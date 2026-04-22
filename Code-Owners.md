@@ -3,9 +3,6 @@
 Route code reviews automatically based on what files are changed.
 
 ---
-
-## Demo Steps (Copy & Paste)
-
 ### Step 1: Create the CODEOWNERS file
 ```bash
 mkdir -p /Users/amyabel/IdeaProjects/SQL_BITS_2026/.github
@@ -37,9 +34,6 @@ git push
 | `/Database/Tables/` | @schema-owners |
 
 ---
-
-## Real-World Scenarios
-
 1. **Security changes always get security review** - Any file in `/Security/` pings the security team
 2. **Schema changes need DBA approval** - Table modifications require DBA sign-off
 3. **Migrations need both teams** - App team and DBA team must both approve
@@ -78,8 +72,6 @@ git push
 | `CODEOWNERS_Example` | Ready-to-use CODEOWNERS file |
 
 ---
-
-## Pro Tips
 
 ### Order Matters
 Later rules override earlier ones. Put general rules first, specific rules last:
